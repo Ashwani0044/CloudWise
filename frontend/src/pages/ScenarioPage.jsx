@@ -3,7 +3,7 @@ import { CostChart, ElasticityChart, BreakEvenChart } from "../components/Charts
 
 import React from 'react';
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || "http://localhost:4000").replace(/\/$/, "");
+const API_BASE = "https://cloudwise-2r2j.onrender.com/";
 
 export default function ScenarioPage({ id }) {
   const [scenario, setScenario] = useState(null);
