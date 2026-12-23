@@ -1,4 +1,5 @@
 import { CLOUDWISE_CONFIG } from "../../../config/cloudwise.config.js";
+import React from 'react';
 
 const money = (value) => new Intl.NumberFormat("en-IN", {
   style: "currency",

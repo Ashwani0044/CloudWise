@@ -1,3 +1,6 @@
+
+import React from 'react';
+
 export default function HowWeDecide() {
   return (
     <section className="page-card">
