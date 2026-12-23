@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#54769c"/>
+    </marker>
+    <style>
+      .title{font:700 30px Arial,sans-serif;fill:#17395f}.sub{font:16px Arial,sans-serif;fill:#60748d}
+      .box{fill:#fff;stroke:#8ba8c7;stroke-width:2;rx:18}.cloud{fill:#f1f6fc;stroke:#7e9fc3;stroke-width:2;rx:22}
+      .heading{font:700 21px Arial,sans-serif;fill:#17395f}.body{font:15px Arial,sans-serif;fill:#425a75}
+      .tag{font:700 12px Arial,sans-serif;fill:#2863a4}.arrow{stroke:#54769c;stroke-width:3;marker-end:url(#arrow)}
+      .small{font:13px Arial,sans-serif;fill:#71839a}
+    </style>
+  </defs>
+  <rect width="1200" height="700" fill="#f7f9fc"/>
+  <text x="60" y="65" class="title">CloudWise · Technical Architecture</text>
+  <text x="60" y="96" class="sub">Stateless app · fictional costs only · ABES Engineering College Cloud Hackathon 2026</text>
+  <rect x="55" y="140" width="1090" height="215" class="cloud"/>
+  <text x="85" y="178" class="heading">Approved free-tier hosting</text>
+  <rect x="95" y="210" width="300" height="105" class="box"/>
+  <text x="125" y="245" class="heading">React + Vite UI</text>
+  <text x="125" y="273" class="body">Forms · charts · scenario pages</text>
+  <text x="125" y="297" class="tag">SaaS · Vercel / Netlify</text>
+  <rect x="450" y="210" width="300" height="105" class="box"/>
+  <text x="480" y="245" class="heading">Express REST API</text>
+  <text x="480" y="273" class="body">Estimate · health · scenarios</text>
+  <text x="480" y="297" class="tag">PaaS · Render / serverless</text>
+  <rect x="805" y="210" width="300" height="105" class="box"/>
+  <text x="835" y="245" class="heading">Neon Postgres</text>
+  <text x="835" y="273" class="body">Shareable saved scenarios</text>
+  <text x="835" y="297" class="tag">DBaaS · pooled pg connection</text>
+  <line x1="395" y1="263" x2="445" y2="263" class="arrow"/>
+  <line x1="750" y1="263" x2="800" y2="263" class="arrow"/>
+  <rect x="95" y="420" width="650" height="190" class="box"/>
+  <text x="125" y="460" class="heading">Shared calculation engine</text>
+  <text x="125" y="492" class="body">Single config source · 70% utilization · min 1 instance · 1-hour scale-up delay</text>
+  <text x="125" y="520" class="body">IaaS / Reserved / PaaS / SaaS / On-premise cost comparisons</text>
+  <text x="125" y="548" class="body">24-hour elasticity · SLA breach hours · mixed plan · break-even</text>
+  <text x="125" y="584" class="tag">Pure JavaScript · no server-side session or disk state</text>
+  <line x1="600" y1="355" x2="600" y2="415" class="arrow"/>
+  <rect x="805" y="420" width="300" height="190" class="box"/>
+  <text x="835" y="460" class="heading">No object storage</text>
+  <text x="835" y="492" class="body">Static assets via frontend host</text>
+  <text x="835" y="520" class="body">All persistent scenarios live in</text>
+  <text x="835" y="545" class="body">Postgres; no local disk dependency</text>
+  <text x="60" y="660" class="small">Zero-cost deployment is subject to free-tier quotas. Never enter a payment card or enable paid autoscaling.</text>
+</svg>
