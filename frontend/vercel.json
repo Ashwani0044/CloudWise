@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/how-we-decide", "destination": "/" },
+    { "source": "/compare", "destination": "/" },
+    { "source": "/scenario/:id", "destination": "/" }
+  ]
+}
