@@ -7,6 +7,8 @@ import HowWeDecide from "./pages/HowWeDecide.jsx";
 import ComparePage from "./pages/ComparePage.jsx";
 import ScenarioPage, { Metrics, MixedPlan, Recommendation } from "./pages/ScenarioPage.jsx";
 import "./styles.css";
+import React from 'react';
+
 
 const API_BASE = (import.meta.env.VITE_API_BASE_URL || "http://localhost:4000").replace(/\/$/, "");
 const path = window.location.pathname;
