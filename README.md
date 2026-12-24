@@ -1,6 +1,6 @@
 # 1. Project overview
 
-**CloudWise** · Name: `[Your full name]` · Roll number: `[Your university roll number]` · Problem chosen: **2 — CloudWise**
+**CloudWise** · Name: Ashwani Bhardwaj · Roll number: 2500320100335 · Problem chosen: **2 — CloudWise**
 
 > Compare cloud models and simulate elastic scaling using the fictional ABES rate card.
 
